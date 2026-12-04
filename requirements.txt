@@ -1,3 +1,5 @@
-aiohttp
-streamlit
-pandas
+streamlit>=1.37
+httpx[http2]>=0.27,<1.0
+orjson>=3.10
+numpy>=1.26
+pandas>=2.2
